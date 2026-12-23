@@ -110,6 +110,9 @@ figcaption { padding-top: var(--s2); }
 /* where */
 .where { padding-bottom: var(--section); }
 .where-title { margin-bottom: var(--s4); }
+.yacht { margin: 0 0 var(--s3); }
+.yacht img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 80%; border-radius: var(--r-card); }
+.yacht figcaption { font-size: .9375rem; color: var(--ink-soft); padding-top: var(--s1); }
 .panels { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); }
 .panel { border-radius: var(--r-card); padding: clamp(24px, 4vw, 48px); }
 .panel h3 { font-size: 1.9rem; margin-bottom: var(--s2); }
@@ -181,6 +184,7 @@ footer a { font-weight: 700; color: #fff; text-decoration-color: var(--sun); tex
   .board-pair { gap: var(--s5); }
   .board-pair img { height: auto; aspect-ratio: 4 / 3; }
   .gallery { grid-template-columns: 1fr 1fr; }
+  .yacht img { aspect-ratio: 4 / 3; object-position: 70% 75%; }
   .how ol { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 700px) {
