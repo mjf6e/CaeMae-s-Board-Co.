@@ -41,6 +41,10 @@ Rules: one action color (fig). Sun is never text on a light background. No gradi
 - Focus: 3px teal outline, sun on navy.
 - Facts row and sizes table: hairline rules, no cards.
 
+## Logo
+
+A thin ring around the CM monogram (Gloock), with the name in navy above it and a hairline rule on each side. Plum on light backgrounds, gold on navy. Files are in `images/`: `logo-lockup` (name and ring), `logo-mark` (ring alone, heavier strokes for small sizes), reversed versions for dark backgrounds, and `app-icon`, `icon-192`, `icon-512`, `apple-touch-icon` and `favicon.svg` for tabs and phone bookmarks. Keep clear space around the ring equal to its inner circle's radius.
+
 ## Imagery
 
 Real food photos only. Hero is the Round Table in an arch crop. Photos have 10px radius, no overlays or filters. Stock photos until Caeleigh's own boards replace them. A boat or deck photo is still missing and is the top image to add.
